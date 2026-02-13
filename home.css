@@ -1,0 +1,155 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("pictures/Ipad wallpaper.jfif");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.mainContainer {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-family: "Lobster Two", sans-serif;
+  color: rgb(233, 89, 113);
+  text-shadow: 0 0 10px white;
+  margin-bottom: 60px;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.envelope1 img {
+  box-shadow: 0 0 10px rgb(226, 108, 127);
+  display: block;
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+}
+
+#button1 {
+  width: 100%;
+  max-width: 250px;
+  margin-top: 20px;
+  height: 40px;
+  background-color: rgb(196, 114, 128);
+  color: white;
+  font-size: 1em;
+  border: none;
+  box-shadow: 0 0 10px pink;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#button1:hover {
+  background-color: rgb(192, 95, 111);
+}
+
+.gift1 {
+  background-color: rgb(246, 215, 220);
+  width: 90%;
+  max-width: 500px;
+  min-height: 300px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 10px gray;
+  border-radius: 10px;
+  display: none;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.goBack,
+.otherGift {
+  width: 60%;
+  max-width: 150px;
+  height: 35px;
+  background-color: rgb(246, 149, 164);
+  color: white;
+  font-size: 1em;
+  border: none;
+  box-shadow: 0px 5px 10px grey;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.goBack:hover,
+.otherGift:hover {
+  background-color: rgb(223, 132, 145);
+}
+
+.message2 {
+  font-family: "Lobster Two", sans-serif;
+  padding: 0 10px;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: justify;
+  letter-spacing: 1px;
+  line-height: 1.8;
+  color: rgb(197, 59, 82);
+  position: relative;
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+}
+
+i {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: clamp(20px, 5vw, 30px);
+  color: rgb(202, 55, 79);
+}
+
+.gift2 {
+  display: none;
+  position: relative;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.gift2 img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    gap: 25px;
+  }
+
+  h1 {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .gift1 {
+    width: 95%;
+    padding: 15px;
+  }
+
+  .goBack,
+  .otherGift {
+    width: 80%;
+  }
+}
